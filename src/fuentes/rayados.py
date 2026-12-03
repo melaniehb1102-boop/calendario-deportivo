@@ -37,10 +37,22 @@ EQUIPOS = {
 
 RE_FASE = re.compile(r"^(Jornada\s+\d+|.*(Final|Cuartos|Repechaje|Play-?In|Reclasificaci).*)$", re.I)
 RE_FECHA = re.compile(r"^(\d{1,2})\s+([A-Za-zÁÉÍÓÚáéíóú]{3})\w*$")
-RE_EQUIPO = re.compile(r"^[A-Z]{2,4}$")
+RE_EQUIPO_ABREV = re.compile(r"^[A-Z]{2,4}$")
+NO_EQUIPO = {"finalizado", "goles", "resumen", "en vivo", "por definir", "todas", "local", "visitante"}
 RE_HORA = re.compile(r"^(\d{1,2}):(\d{2})(\s*[A-Z]{2,4})?$")
 RE_MARCADOR = re.compile(r"^\d+\s*-\s*\d+")
 RE_TEMPORADA = re.compile(r"Season\s+(\d{4})/(\d{4})")
+
+
+def _es_equipo(t: str) -> bool:
+    return not (t.lower() in NO_EQUIPO or RE_FASE.match(t) or RE_FECHA.match(t)
+                or RE_HORA.match(t) or RE_MARCADOR.match(t) or len(t) > 40)
+
+
+def _nombre(t: str) -> str:
+    if t in ("MTY", "Monterrey", "CF Monterrey"):
+        return "Rayados"
+    return EQUIPOS.get(t, t)
 
 
 def _slug(t: str) -> str:
@@ -114,7 +126,7 @@ def interpretar(texto: str) -> tuple[list[Partido], list[str]]:
     while i < len(lineas) - 4:
         fase, f, loc, medio, vis = lineas[i:i + 5]
         mf = RE_FECHA.match(f)
-        if not (RE_FASE.match(fase) and mf and RE_EQUIPO.match(loc) and RE_EQUIPO.match(vis)):
+        if not (RE_FASE.match(fase) and mf and _es_equipo(loc) and _es_equipo(vis)):
             i += 1
             continue
         siguiente = lineas[i + 5] if i + 5 < len(lineas) else ""
@@ -139,18 +151,19 @@ def interpretar(texto: str) -> tuple[list[Partido], list[str]]:
         elif "cancel" in texto_estado:
             estado = "cancelado"
 
-        local, visitante = EQUIPOS.get(loc, loc), EQUIPOS.get(vis, vis)
+        local, visitante = _nombre(loc), _nombre(vis)
         fase_bonita = re.sub(r"Jornada\s+0?(\d+)", r"Jornada \1", fase)
         partidos.append(Partido(
             uid=f"rayados-{anio1}-{_slug(torneo)}-{_slug(fase_bonita)}@calendario-deportivo",
             equipo="Rayados", local=local, visitante=visitante,
             competicion=f"{torneo} · {fase_bonita}", fecha=fecha, hora=hora, duracion_min=120,
-            sede=("Estadio BBVA, Guadalupe, N.L." if loc == "MTY" else None),
+            sede=("Estadio BBVA, Guadalupe, N.L." if local == "Rayados" else None),
             estado=estado, fuente=URL,
             extra={"abreviaturas": (loc, vis)},
         ))
-        if loc not in EQUIPOS or vis not in EQUIPOS:
-            avisos.append(f"Rayados: abreviatura sin nombre conocido en {loc} vs {vis}")
+        for t in (loc, vis):
+            if RE_EQUIPO_ABREV.match(t) and t not in EQUIPOS:
+                avisos.append(f"Rayados: abreviatura sin nombre conocido: {t}")
         i += 5
     if not partidos:
         raise RuntimeError("rayados.com: el calendario no mostró partidos reconocibles")
