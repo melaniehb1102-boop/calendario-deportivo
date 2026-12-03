@@ -33,3 +33,27 @@ Horas en zona America/Monterrey.
 - NUEVO · Texas Tech: Texas Tech vs TCU — 2026-11-26 hora por confirmar (NCAA Football · Big 12)
 - NUEVO · Texas Tech: Texas Tech vs Utah — 2026-12-04 19:00 (Edward Jones Big 12 Championship)
 - No se pudo leer la fuente de Rayados (rayados.com: el calendario no mostró partidos reconocibles). Se conservan los partidos anteriores sin cambios.
+
+## 2026-12-03 16:11
+- NUEVO · Rayados: Rayados vs Santos Laguna — 2026-07-18 hora por confirmar (Liga MX · Jornada 1)
+- NUEVO · Rayados: Necaxa vs Rayados — 2026-07-26 hora por confirmar (Liga MX · Jornada 2)
+- NUEVO · Rayados: Atlas vs Rayados — 2026-08-01 hora por confirmar (Liga MX · Jornada 3)
+- NUEVO · Rayados: Rayados vs Juárez — 2026-08-15 hora por confirmar (Liga MX · Jornada 4)
+- NUEVO · Rayados: León vs Rayados — 2026-08-21 hora por confirmar (Liga MX · Jornada 5)
+- NUEVO · Rayados: Rayados vs San Luis — 2026-08-30 hora por confirmar (Liga MX · Jornada 6)
+- NUEVO · Rayados: Querétaro vs Rayados — 2026-11-14 hora por confirmar (Liga MX · Jornada 7)
+- NUEVO · Rayados: Rayados vs Tigres — 2026-09-12 hora por confirmar (Liga MX · Jornada 8)
+- NUEVO · Rayados: Rayados vs Cruz Azul — 2026-09-19 hora por confirmar (Liga MX · Jornada 9)
+- NUEVO · Rayados: Atlante vs Rayados — 2026-09-25 hora por confirmar (Liga MX · Jornada 10)
+- NUEVO · Rayados: Club América vs Rayados — 2026-10-10 hora por confirmar (Liga MX · Jornada 11)
+- NUEVO · Rayados: Rayados vs Pachuca — 2026-10-18 hora por confirmar (Liga MX · Jornada 12)
+- NUEVO · Rayados: Puebla vs Rayados — 2026-10-21 hora por confirmar (Liga MX · Jornada 13)
+- NUEVO · Rayados: Rayados vs Chivas — 2026-10-24 hora por confirmar (Liga MX · Jornada 14)
+- NUEVO · Rayados: Rayados vs Tijuana — 2026-10-31 hora por confirmar (Liga MX · Jornada 15)
+- NUEVO · Rayados: Toluca vs Rayados — 2026-11-07 hora por confirmar (Liga MX · Jornada 16)
+- NUEVO · Rayados: Pumas vs Rayados — 2026-11-21 hora por confirmar (Liga MX · Jornada 17)
+- NUEVO · Rayados: Rayados vs Club América — 2026-11-25 hora por confirmar (Liga MX · Cuartos de final - Ida)
+- NUEVO · Rayados: Club América vs Rayados — 2026-11-28 hora por confirmar (Liga MX · Cuartos de final - Vuelta)
+- NUEVO · Rayados: Rayados vs Chivas — 2026-12-03 21:00 (Liga MX · Semifinal - Ida)
+- NUEVO · Rayados: Chivas vs Rayados — 2026-12-06 20:07 (Liga MX · Semifinal - Vuelta)
+- La fuente de Rayados volvió a responder
