@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calendario DEPORTES</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 20px;line-height:1.5;color:#222}a.b{display:inline-block;background:#0a7;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600}code{background:#f2f2f2;padding:2px 6px;border-radius:4px;word-break:break-all}</style>
+</head><body>
+<h1>Calendario DEPORTES</h1>
+<p>Dallas Cowboys, Rayados y Texas Tech, en hora de Monterrey, con alerta una hora antes.</p>
+<p><a class="b" id="sub" href="deportes.ics">Suscribirme en el iPhone</a></p>
+<p>Dirección para suscribirse manualmente:<br><code id="url">deportes.ics</code></p>
+<script>
+const u=new URL('deportes.ics',location.href);document.getElementById('url').textContent=u.href;
+document.getElementById('sub').href='webcal://'+u.host+u.pathname;
+</script>
+</body></html>

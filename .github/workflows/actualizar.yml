@@ -1,0 +1,54 @@
+name: Actualizar calendario DEPORTES
+
+on:
+  schedule:
+    # GitHub usa hora UTC. Monterrey = UTC-6 todo el año.
+    - cron: "0 14 * * *"   # 8:00 a. m. Monterrey, todos los días
+    - cron: "0 2 * * *"    # 8:00 p. m. Monterrey, todos los días
+  workflow_dispatch:        # botón "Run workflow" para ejecutarlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calendario
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Pruebas
+        run: python tests/test_basico.py
+
+      - name: Consultar fuentes oficiales y generar calendario
+        id: actualizar
+        run: python src/actualizar.py
+        continue-on-error: true
+
+      - name: Guardar cambios en el repositorio
+        run: |
+          git config user.name "calendario-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data
+          git commit -m "Actualización $(TZ=America/Monterrey date '+%Y-%m-%d %H:%M')" || echo "Sin cambios"
+          git push
+
+      - name: Avisar si una fuente lleva varias revisiones sin responder
+        if: steps.actualizar.outcome == 'failure'
+        run: |
+          echo "Una fuente oficial no responde desde hace varias revisiones. Revisa data/historial.md"
+          exit 1
