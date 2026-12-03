@@ -1,0 +1,35 @@
+# Historial de cambios del calendario DEPORTES
+
+Horas en zona America/Monterrey.
+
+## 2026-12-03 16:09
+- NUEVO · Cowboys: New York Giants vs Dallas Cowboys — 2026-09-13 18:20 (NFL · Temporada regular · Semana 1)
+- NUEVO · Cowboys: Dallas Cowboys vs Washington Commanders — 2026-09-20 14:25 (NFL · Temporada regular · Semana 2)
+- NUEVO · Cowboys: Baltimore Ravens vs Dallas Cowboys — 2026-09-27 14:25 (NFL · Temporada regular · Semana 3)
+- NUEVO · Cowboys: Houston Texans vs Dallas Cowboys — 2026-10-04 11:00 (NFL · Temporada regular · Semana 4)
+- NUEVO · Cowboys: Dallas Cowboys vs Tampa Bay Buccaneers — 2026-10-08 18:15 (NFL · Temporada regular · Semana 5)
+- NUEVO · Cowboys: Green Bay Packers vs Dallas Cowboys — 2026-10-18 18:20 (NFL · Temporada regular · Semana 6)
+- NUEVO · Cowboys: Philadelphia Eagles vs Dallas Cowboys — 2026-10-26 18:15 (NFL · Temporada regular · Semana 7)
+- NUEVO · Cowboys: Dallas Cowboys vs Arizona Cardinals — 2026-11-01 12:00 (NFL · Temporada regular · Semana 8)
+- NUEVO · Cowboys: Indianapolis Colts vs Dallas Cowboys — 2026-11-08 12:00 (NFL · Temporada regular · Semana 9)
+- NUEVO · Cowboys: Dallas Cowboys vs San Francisco 49ers — 2026-11-15 15:25 (NFL · Temporada regular · Semana 10)
+- NUEVO · Cowboys: Dallas Cowboys vs Tennessee Titans — 2026-11-22 12:00 (NFL · Temporada regular · Semana 11)
+- NUEVO · Cowboys: Dallas Cowboys vs Philadelphia Eagles — 2026-11-26 15:30 (NFL · Temporada regular · Semana 12)
+- NUEVO · Cowboys: Seattle Seahawks vs Dallas Cowboys — 2026-12-07 19:15 (NFL · Temporada regular · Semana 13)
+- NUEVO · Cowboys: Los Angeles Rams vs Dallas Cowboys — 2026-12-20 15:25 (NFL · Temporada regular · Semana 15)
+- NUEVO · Cowboys: Dallas Cowboys vs Jacksonville Jaguars — 2026-12-27 19:20 (NFL · Temporada regular · Semana 16)
+- NUEVO · Cowboys: Dallas Cowboys vs New York Giants — 2027-01-03 12:00 (NFL · Temporada regular · Semana 17)
+- NUEVO · Texas Tech: Texas Tech vs Abilene Christian — 2026-09-05 hora por confirmar (NCAA Football)
+- NUEVO · Texas Tech: Oregon State vs Texas Tech — 2026-09-12 17:30 (NCAA Football)
+- NUEVO · Texas Tech: Texas Tech vs Houston — 2026-09-18 hora por confirmar (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Texas Tech vs Sam Houston — 2026-09-26 hora por confirmar (NCAA Football)
+- NUEVO · Texas Tech: Colorado vs Texas Tech — 2026-10-03 17:30 (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Texas Tech vs Arizona State — 2026-10-17 13:30 (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Cincinnati vs Texas Tech — 2026-10-24 hora por confirmar (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Texas Tech vs Arizona — 2026-10-31 hora por confirmar (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Texas Tech vs West Virginia — 2026-11-07 20:30 (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Oklahoma State vs Texas Tech — 2026-11-14 20:30 (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Baylor vs Texas Tech — 2026-11-21 14:30 (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Texas Tech vs TCU — 2026-11-26 hora por confirmar (NCAA Football · Big 12)
+- NUEVO · Texas Tech: Texas Tech vs Utah — 2026-12-04 19:00 (Edward Jones Big 12 Championship)
+- No se pudo leer la fuente de Rayados (rayados.com: el calendario no mostró partidos reconocibles). Se conservan los partidos anteriores sin cambios.
