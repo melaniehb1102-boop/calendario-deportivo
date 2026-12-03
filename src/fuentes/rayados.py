@@ -72,9 +72,20 @@ def leer_pagina(depuracion: Path | None = None) -> str:
                     pass
 
         pag.on("response", guardar)
-        pag.goto(src, wait_until="networkidle", timeout=60000)
-        pag.wait_for_function("document.body.innerText.includes('Jornada')", timeout=60000)
-        texto = pag.inner_text("body")
+        listo = r"() => /\n\d{1,2} (Ene|Feb|Mar|Abr|May|Jun|Jul|Ago|Sep|Oct|Nov|Dic)\n/i.test(document.body.innerText)"
+        texto = ""
+        # 1) Dentro de la propia página de rayados.com (el módulo incrustado)
+        try:
+            iframe = pag.locator("iframe[src*='golstats']").first
+            iframe.scroll_into_view_if_needed(timeout=15000)
+            marco = iframe.element_handle().content_frame()
+            marco.wait_for_function(listo, timeout=60000)
+            texto = marco.inner_text("body")
+        except Exception as e:  # 2) Abriendo directamente la dirección del módulo oficial
+            print(f"   (rayados: reintento abriendo el módulo directo: {e})")
+            pag.goto(src, wait_until="networkidle", timeout=60000, referer=URL)
+            pag.wait_for_function(listo, timeout=60000)
+            texto = pag.inner_text("body")
         nav.close()
 
     if depuracion:

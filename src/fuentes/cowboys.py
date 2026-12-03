@@ -64,6 +64,9 @@ def obtener(html: str | None = None) -> tuple[list[Partido], list[str]]:
         rival = _texto(t, ".nfl-o-matchup-cards__team-full-name")
         lugar = _texto(t, ".nfl-o-matchup-cards__team-game-location").upper()
         sede = _texto(t, ".nfl-o-matchup-cards__venue--location") or None
+        if not lugar:
+            # Los partidos ya jugados no muestran "VS/AT"; se usa la sede (AT&T Stadium = casa)
+            lugar = "VS" if sede and "AT&T Stadium" in sede else "AT"
         if lugar == "AT":
             local, visitante = rival, EQUIPO
         else:

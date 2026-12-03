@@ -65,6 +65,8 @@ def combinar(estado: dict, equipo: str, nuevos, ahora_iso: str, hoy: str) -> lis
     vistos = set()
     for p in nuevos:
         n = p.dict()
+        if n["fecha"] < hoy and n["estado"] == "programado":
+            n["estado"] = "finalizado"  # partido de días pasados
         uid = n["uid"]
         vistos.add(uid)
         viejo = guardados.get(uid)
