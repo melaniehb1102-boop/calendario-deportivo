@@ -57,3 +57,6 @@ Horas en zona America/Monterrey.
 - NUEVO · Rayados: Rayados vs Chivas — 2026-12-03 21:00 (Liga MX · Semifinal - Ida)
 - NUEVO · Rayados: Chivas vs Rayados — 2026-12-06 20:07 (Liga MX · Semifinal - Vuelta)
 - La fuente de Rayados volvió a responder
+
+## 2026-12-03 21:36
+- NO APARECE EN LA FUENTE (se sigue verificando) · Rayados: Rayados vs Chivas — 2026-12-03 21:00 (Liga MX · Semifinal - Ida)

@@ -5,18 +5,18 @@
         "Cowboys: Washington Commanders vs Dallas Cowboys sin fecha oficial todavía (TBD)"
       ],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-03T22:11:05+00:00"
+      "ultima_lectura_ok": "2026-12-04T03:36:09+00:00"
     },
     "Rayados": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-03T22:11:05+00:00",
+      "ultima_lectura_ok": "2026-12-04T03:36:09+00:00",
       "ultimo_error": "RuntimeError: rayados.com: el calendario no mostró partidos reconocibles"
     },
     "Texas Tech": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-03T22:11:05+00:00"
+      "ultima_lectura_ok": "2026-12-04T03:36:09+00:00"
     }
   },
   "partidos": {
@@ -656,7 +656,7 @@
       "duracion_min": 120,
       "equipo": "Rayados",
       "estado": "programado",
-      "faltas": 0,
+      "faltas": 1,
       "fecha": "2026-12-03",
       "fuente": "https://www.rayados.com/es/calendarios/calendario/varonil",
       "hora": "21:00",
@@ -921,5 +921,5 @@
       "visitante": "Utah"
     }
   },
-  "ultima_revision": "2026-12-03T22:11:05+00:00"
+  "ultima_revision": "2026-12-04T03:36:09+00:00"
 }
