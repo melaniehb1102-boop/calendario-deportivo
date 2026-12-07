@@ -5,18 +5,18 @@
         "Cowboys: Washington Commanders vs Dallas Cowboys sin fecha oficial todavía (TBD)"
       ],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-07T02:54:07+00:00"
+      "ultima_lectura_ok": "2026-12-07T14:59:02+00:00"
     },
     "Rayados": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-07T02:54:07+00:00",
+      "ultima_lectura_ok": "2026-12-07T14:59:02+00:00",
       "ultimo_error": "RuntimeError: rayados.com: el calendario no mostró partidos reconocibles"
     },
     "Texas Tech": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-07T02:54:07+00:00"
+      "ultima_lectura_ok": "2026-12-07T14:59:02+00:00"
     }
   },
   "partidos": {
@@ -673,15 +673,15 @@
       "creado": "2026-12-03T22:11:05+00:00",
       "duracion_min": 120,
       "equipo": "Rayados",
-      "estado": "programado",
-      "faltas": 1,
+      "estado": "finalizado",
+      "faltas": 0,
       "fecha": "2026-12-06",
       "fuente": "https://www.rayados.com/es/calendarios/calendario/varonil",
       "hora": "20:07",
       "local": "Chivas",
-      "modificado": "2026-12-03T22:11:05+00:00",
+      "modificado": "2026-12-07T14:59:02+00:00",
       "nota": null,
-      "secuencia": 0,
+      "secuencia": 1,
       "sede": null,
       "uid": "rayados-2026-liga-mx-semifinal-vuelta@calendario-deportivo",
       "visitante": "Rayados"
@@ -939,5 +939,5 @@
       "visitante": "Texas Tech"
     }
   },
-  "ultima_revision": "2026-12-07T02:54:07+00:00"
+  "ultima_revision": "2026-12-07T14:59:02+00:00"
 }
