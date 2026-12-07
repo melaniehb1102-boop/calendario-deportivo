@@ -60,3 +60,7 @@ Horas en zona America/Monterrey.
 
 ## 2026-12-03 21:36
 - NO APARECE EN LA FUENTE (se sigue verificando) · Rayados: Rayados vs Chivas — 2026-12-03 21:00 (Liga MX · Semifinal - Ida)
+
+## 2026-12-06 20:54
+- NUEVO · Texas Tech: Miami vs Texas Tech — 2026-12-19 18:30 (CFP First Round)
+- NO APARECE EN LA FUENTE (se sigue verificando) · Rayados: Chivas vs Rayados — 2026-12-06 20:07 (Liga MX · Semifinal - Vuelta)

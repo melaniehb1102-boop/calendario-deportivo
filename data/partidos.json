@@ -5,18 +5,18 @@
         "Cowboys: Washington Commanders vs Dallas Cowboys sin fecha oficial todavía (TBD)"
       ],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-06T14:45:05+00:00"
+      "ultima_lectura_ok": "2026-12-07T02:54:07+00:00"
     },
     "Rayados": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-06T14:45:05+00:00",
+      "ultima_lectura_ok": "2026-12-07T02:54:07+00:00",
       "ultimo_error": "RuntimeError: rayados.com: el calendario no mostró partidos reconocibles"
     },
     "Texas Tech": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-06T14:45:05+00:00"
+      "ultima_lectura_ok": "2026-12-07T02:54:07+00:00"
     }
   },
   "partidos": {
@@ -674,7 +674,7 @@
       "duracion_min": 120,
       "equipo": "Rayados",
       "estado": "programado",
-      "faltas": 0,
+      "faltas": 1,
       "fecha": "2026-12-06",
       "fuente": "https://www.rayados.com/es/calendarios/calendario/varonil",
       "hora": "20:07",
@@ -919,7 +919,25 @@
       "sede": "AT&T Stadium, Arlington, Texas",
       "uid": "texastech-22099@calendario-deportivo",
       "visitante": "Utah"
+    },
+    "texastech-22124@calendario-deportivo": {
+      "competicion": "CFP First Round",
+      "creado": "2026-12-07T02:54:07+00:00",
+      "duracion_min": 210,
+      "equipo": "Texas Tech",
+      "estado": "programado",
+      "faltas": 0,
+      "fecha": "2026-12-19",
+      "fuente": "https://texastech.com/sports/football/schedule",
+      "hora": "18:30",
+      "local": "Miami",
+      "modificado": "2026-12-07T02:54:07+00:00",
+      "nota": null,
+      "secuencia": 0,
+      "sede": "Miami Gardens, Fla. (Hard Rock Stadium)",
+      "uid": "texastech-22124@calendario-deportivo",
+      "visitante": "Texas Tech"
     }
   },
-  "ultima_revision": "2026-12-06T14:45:05+00:00"
+  "ultima_revision": "2026-12-07T02:54:07+00:00"
 }
