@@ -5,18 +5,18 @@
         "Cowboys: Washington Commanders vs Dallas Cowboys sin fecha oficial todavía (TBD)"
       ],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-07T14:59:02+00:00"
+      "ultima_lectura_ok": "2026-12-08T02:52:17+00:00"
     },
     "Rayados": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-07T14:59:02+00:00",
+      "ultima_lectura_ok": "2026-12-08T02:52:17+00:00",
       "ultimo_error": "RuntimeError: rayados.com: el calendario no mostró partidos reconocibles"
     },
     "Texas Tech": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-07T14:59:02+00:00"
+      "ultima_lectura_ok": "2026-12-08T02:52:17+00:00"
     }
   },
   "partidos": {
@@ -237,7 +237,7 @@
       "visitante": "Philadelphia Eagles"
     },
     "cowboys-ac207eae-4feb-11f1-abca-2c54536568a9@calendario-deportivo": {
-      "competicion": "NFL · Temporada regular · Semana 13",
+      "competicion": "NFL · Temporada regular",
       "creado": "2026-12-03T22:09:52+00:00",
       "duracion_min": 210,
       "equipo": "Cowboys",
@@ -246,10 +246,10 @@
       "fecha": "2026-12-07",
       "fuente": "https://www.dallascowboys.com/schedule/",
       "hora": "19:15",
-      "local": "Seattle Seahawks",
-      "modificado": "2026-12-03T22:09:52+00:00",
+      "local": "Dallas Cowboys",
+      "modificado": "2026-12-08T02:52:17+00:00",
       "nota": null,
-      "secuencia": 0,
+      "secuencia": 1,
       "sede": "Lumen Field",
       "uid": "cowboys-ac207eae-4feb-11f1-abca-2c54536568a9@calendario-deportivo",
       "visitante": "Dallas Cowboys"
@@ -342,6 +342,24 @@
       "secuencia": 0,
       "sede": null,
       "uid": "rayados-2026-liga-mx-cuartos-de-final-vuelta@calendario-deportivo",
+      "visitante": "Rayados"
+    },
+    "rayados-2026-liga-mx-finalizado@calendario-deportivo": {
+      "competicion": "Liga MX · Finalizado",
+      "creado": "2026-12-08T02:52:17+00:00",
+      "duracion_min": 120,
+      "equipo": "Rayados",
+      "estado": "finalizado",
+      "faltas": 0,
+      "fecha": "2026-12-06",
+      "fuente": "https://www.rayados.com/es/calendarios/calendario/varonil",
+      "hora": null,
+      "local": "Chivas",
+      "modificado": "2026-12-08T02:52:17+00:00",
+      "nota": null,
+      "secuencia": 0,
+      "sede": null,
+      "uid": "rayados-2026-liga-mx-finalizado@calendario-deportivo",
       "visitante": "Rayados"
     },
     "rayados-2026-liga-mx-jornada-10@calendario-deportivo": {
@@ -939,5 +957,5 @@
       "visitante": "Texas Tech"
     }
   },
-  "ultima_revision": "2026-12-07T14:59:02+00:00"
+  "ultima_revision": "2026-12-08T02:52:17+00:00"
 }

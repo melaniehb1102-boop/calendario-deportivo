@@ -64,3 +64,7 @@ Horas en zona America/Monterrey.
 ## 2026-12-06 20:54
 - NUEVO · Texas Tech: Miami vs Texas Tech — 2026-12-19 18:30 (CFP First Round)
 - NO APARECE EN LA FUENTE (se sigue verificando) · Rayados: Chivas vs Rayados — 2026-12-06 20:07 (Liga MX · Semifinal - Vuelta)
+
+## 2026-12-07 20:52
+- MODIFICADO · Cowboys: Dallas Cowboys vs Dallas Cowboys — 2026-12-07 19:15 (NFL · Temporada regular) · local: Seattle Seahawks → Dallas Cowboys; competicion: NFL · Temporada regular · Semana 13 → NFL · Temporada regular
+- NUEVO · Rayados: Chivas vs Rayados — 2026-12-06 hora por confirmar (Liga MX · Finalizado)
