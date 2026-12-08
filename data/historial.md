@@ -68,3 +68,6 @@ Horas en zona America/Monterrey.
 ## 2026-12-07 20:52
 - MODIFICADO · Cowboys: Dallas Cowboys vs Dallas Cowboys — 2026-12-07 19:15 (NFL · Temporada regular) · local: Seattle Seahawks → Dallas Cowboys; competicion: NFL · Temporada regular · Semana 13 → NFL · Temporada regular
 - NUEVO · Rayados: Chivas vs Rayados — 2026-12-06 hora por confirmar (Liga MX · Finalizado)
+
+## 2026-12-08 08:58
+- MODIFICADO · Cowboys: Seattle Seahawks vs Dallas Cowboys — 2026-12-07 19:15 (NFL · Temporada regular · Semana 13) · local: Dallas Cowboys → Seattle Seahawks; competicion: NFL · Temporada regular → NFL · Temporada regular · Semana 13; estado: programado → finalizado
