@@ -2,148 +2,53 @@ Calendario
 Por JornadaPor Fecha
 Liga MX
 Season 2026/2027
-Monterrey
-Todas
-Visitante
-Local
-Jornada 01
-18 Jul
-Monterrey
-3 - 2
-Santos Laguna
-Finalizado
-Goles
-Resumen
-Jornada 02
-26 Jul
-Necaxa
-2 - 1
-Monterrey
-Finalizado
-Jornada 03
-1 Ago
-Atlas
-0 - 2
-Monterrey
-Finalizado
-Jornada 04
-15 Ago
-Monterrey
-6 - 1
-Juárez
-Finalizado
-Goles
-Resumen
-Jornada 05
-21 Ago
-León
-2 - 0
-Monterrey
-Finalizado
-Jornada 06
-30 Ago
-Monterrey
-1 - 3
-San Luis
-Finalizado
-Goles
-Resumen
-Jornada 07
-14 Nov
-Querétaro
-0 - 1
-Monterrey
-Finalizado
-Jornada 08
-12 Sep
-Monterrey
-0 - 0
-Tigres
-Finalizado
-Resumen
-Jornada 09
-19 Sep
-Monterrey
-1 - 0
-Cruz Azul
-Finalizado
-Goles
-Resumen
-Jornada 10
-25 Sep
-Atlante
-4 - 2
-Monterrey
-Finalizado
-Jornada 11
-10 Oct
-Club América
-1 - 1
-Monterrey
-Finalizado
-Jornada 12
-18 Oct
-Monterrey
-2 - 1
-Pachuca
-Finalizado
-Goles
-Resumen
-Jornada 13
-21 Oct
-Puebla
-1 - 4
-Monterrey
-Finalizado
-Jornada 14
-24 Oct
-Monterrey
-0 - 1
-Chivas
-Finalizado
-Goles
-Resumen
-Jornada 15
-31 Oct
-Monterrey
-3 - 3
-Tijuana
-Finalizado
-Goles
-Resumen
-Jornada 16
-7 Nov
-Toluca
-4 - 0
-Monterrey
-Finalizado
-Jornada 17
-21 Nov
-Pumas
-0 - 2
-Monterrey
-Finalizado
-Cuartos de final - Ida
-25 Nov
-Monterrey
-0 - 0
-Club América
-Finalizado
-Resumen
-Cuartos de final - Vuelta
-28 Nov
-Club América
-0 - 2
-Monterrey
-Finalizado
-Semifinal - Ida
-3 Dic
-Monterrey
-0 - 0
-Chivas
-Finalizado
-Resumen
 Semifinal - Vuelta
+01
+JORNADA
+02
+JORNADA
+03
+JORNADA
+04
+JORNADA
+05
+JORNADA
+06
+JORNADA
+07
+JORNADA
+08
+JORNADA
+09
+JORNADA
+10
+JORNADA
+11
+JORNADA
+12
+JORNADA
+13
+JORNADA
+14
+JORNADA
+15
+JORNADA
+16
+JORNADA
+17
+JORNADA
+CFI
+CFV
+SFI
+SFV
+FI
+FV
+Item 14 of 23
+5 Dic
+Cruz Azul
+2 - 0
+Toluca
+Finalizado
 6 Dic
 Chivas
 1 - 1
