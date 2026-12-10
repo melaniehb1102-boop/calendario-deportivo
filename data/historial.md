@@ -71,3 +71,6 @@ Horas en zona America/Monterrey.
 
 ## 2026-12-08 08:58
 - MODIFICADO · Cowboys: Seattle Seahawks vs Dallas Cowboys — 2026-12-07 19:15 (NFL · Temporada regular · Semana 13) · local: Dallas Cowboys → Seattle Seahawks; competicion: NFL · Temporada regular → NFL · Temporada regular · Semana 13; estado: programado → finalizado
+
+## 2026-12-10 09:39
+- MODIFICADO · Texas Tech: Miami vs Texas Tech — 2026-12-19 18:30 (2026 College Football Playoff First Round) · competicion: CFP First Round → 2026 College Football Playoff First Round
