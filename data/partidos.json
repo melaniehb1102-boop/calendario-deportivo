@@ -5,18 +5,18 @@
         "Cowboys: Washington Commanders vs Dallas Cowboys sin fecha oficial todavía (TBD)"
       ],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-10T15:39:47+00:00"
+      "ultima_lectura_ok": "2026-12-11T03:30:31+00:00"
     },
     "Rayados": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-10T15:39:47+00:00",
+      "ultima_lectura_ok": "2026-12-11T03:30:31+00:00",
       "ultimo_error": "RuntimeError: rayados.com: el calendario no mostró partidos reconocibles"
     },
     "Texas Tech": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-10T15:39:47+00:00"
+      "ultima_lectura_ok": "2026-12-11T03:30:31+00:00"
     }
   },
   "partidos": {
@@ -957,5 +957,5 @@
       "visitante": "Texas Tech"
     }
   },
-  "ultima_revision": "2026-12-10T15:39:47+00:00"
+  "ultima_revision": "2026-12-11T03:30:31+00:00"
 }
