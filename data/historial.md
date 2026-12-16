@@ -74,3 +74,6 @@ Horas en zona America/Monterrey.
 
 ## 2026-12-10 09:39
 - MODIFICADO · Texas Tech: Miami vs Texas Tech — 2026-12-19 18:30 (2026 College Football Playoff First Round) · competicion: CFP First Round → 2026 College Football Playoff First Round
+
+## 2026-12-16 08:45
+- No se pudo leer la fuente de Rayados (rayados.com: el calendario no mostró partidos reconocibles). Se conservan los partidos anteriores sin cambios.
