@@ -89,3 +89,6 @@ Horas en zona America/Monterrey.
 
 ## 2026-12-20 20:48
 - No se pudo leer la fuente de Rayados (rayados.com: el calendario no mostró partidos reconocibles). Se conservan los partidos anteriores sin cambios.
+
+## 2026-12-21 08:47
+- La fuente de Rayados volvió a responder
