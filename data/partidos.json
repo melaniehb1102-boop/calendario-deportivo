@@ -5,18 +5,18 @@
         "Cowboys: Washington Commanders vs Dallas Cowboys sin fecha oficial todavía (TBD)"
       ],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-20T14:43:44+00:00"
+      "ultima_lectura_ok": "2026-12-21T02:48:00+00:00"
     },
     "Rayados": {
       "avisos": [],
-      "fallos_seguidos": 0,
+      "fallos_seguidos": 1,
       "ultima_lectura_ok": "2026-12-20T14:43:44+00:00",
       "ultimo_error": "RuntimeError: rayados.com: el calendario no mostró partidos reconocibles"
     },
     "Texas Tech": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-20T14:43:44+00:00"
+      "ultima_lectura_ok": "2026-12-21T02:48:00+00:00"
     }
   },
   "partidos": {
@@ -259,15 +259,15 @@
       "creado": "2026-12-03T22:09:52+00:00",
       "duracion_min": 210,
       "equipo": "Cowboys",
-      "estado": "programado",
+      "estado": "finalizado",
       "faltas": 0,
       "fecha": "2026-12-20",
       "fuente": "https://www.dallascowboys.com/schedule/",
       "hora": "15:25",
       "local": "Los Angeles Rams",
-      "modificado": "2026-12-03T22:09:52+00:00",
+      "modificado": "2026-12-21T02:48:00+00:00",
       "nota": null,
-      "secuencia": 0,
+      "secuencia": 1,
       "sede": "SoFi Stadium",
       "uid": "cowboys-ac7f5336-4feb-11f1-abca-2c54536568a9@calendario-deportivo",
       "visitante": "Dallas Cowboys"
@@ -957,5 +957,5 @@
       "visitante": "Texas Tech"
     }
   },
-  "ultima_revision": "2026-12-20T14:43:44+00:00"
+  "ultima_revision": "2026-12-21T02:48:00+00:00"
 }
