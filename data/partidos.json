@@ -5,18 +5,18 @@
         "Cowboys: Washington Commanders vs Dallas Cowboys sin fecha oficial todavía (TBD)"
       ],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-27T14:29:55+00:00"
+      "ultima_lectura_ok": "2026-12-28T02:45:02+00:00"
     },
     "Rayados": {
       "avisos": [],
-      "fallos_seguidos": 1,
-      "ultima_lectura_ok": "2026-12-27T02:39:59+00:00",
+      "fallos_seguidos": 0,
+      "ultima_lectura_ok": "2026-12-28T02:45:02+00:00",
       "ultimo_error": "RuntimeError: rayados.com: el calendario no mostró partidos reconocibles"
     },
     "Texas Tech": {
       "avisos": [],
       "fallos_seguidos": 0,
-      "ultima_lectura_ok": "2026-12-27T14:29:55+00:00"
+      "ultima_lectura_ok": "2026-12-28T02:45:02+00:00"
     }
   },
   "partidos": {
@@ -273,7 +273,7 @@
       "visitante": "Dallas Cowboys"
     },
     "cowboys-ac9e4a3a-4feb-11f1-abca-2c54536568a9@calendario-deportivo": {
-      "competicion": "NFL · Temporada regular · Semana 16",
+      "competicion": "NFL · Temporada regular",
       "creado": "2026-12-03T22:09:52+00:00",
       "duracion_min": 210,
       "equipo": "Cowboys",
@@ -283,9 +283,9 @@
       "fuente": "https://www.dallascowboys.com/schedule/",
       "hora": "19:20",
       "local": "Dallas Cowboys",
-      "modificado": "2026-12-03T22:09:52+00:00",
+      "modificado": "2026-12-28T02:45:02+00:00",
       "nota": null,
-      "secuencia": 0,
+      "secuencia": 1,
       "sede": "AT&T Stadium",
       "uid": "cowboys-ac9e4a3a-4feb-11f1-abca-2c54536568a9@calendario-deportivo",
       "visitante": "Jacksonville Jaguars"
@@ -957,5 +957,5 @@
       "visitante": "Texas Tech"
     }
   },
-  "ultima_revision": "2026-12-27T14:29:55+00:00"
+  "ultima_revision": "2026-12-28T02:45:02+00:00"
 }
