@@ -108,3 +108,6 @@ Horas en zona America/Monterrey.
 
 ## 2026-12-28 08:49
 - MODIFICADO · Cowboys: Dallas Cowboys vs Jacksonville Jaguars — 2026-12-27 19:20 (NFL · Temporada regular · Semana 16) · competicion: NFL · Temporada regular → NFL · Temporada regular · Semana 16; estado: programado → finalizado
+
+## 2026-12-29 20:43
+- No se pudo leer la fuente de Rayados (rayados.com: el calendario no mostró partidos reconocibles). Se conservan los partidos anteriores sin cambios.
